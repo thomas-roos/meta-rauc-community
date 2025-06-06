@@ -32,6 +32,8 @@ Currently available meta layers are:
   RAUC demo layer for industrial single board computer DHSBC STM32MP13
 * `meta-rauc-st-stm32mp <https://github.com/rauc/meta-rauc-community/tree/master/meta-rauc-st-stm32mp>`_:
   RAUC demo layer for STM32MP157F-DK2 and other STM32MP embedded Linux devices
+* `meta-rauc-aws-ec2 <https://github.com/rauc/meta-rauc-community/tree/scarthgap/meta-rauc-aws-ec2>`_:
+  RAUC demo layer for AWS EC2 instances (meta-aws)
 
 The layers perform the required integration steps for setting up a redundant
 boot with RAUC:
